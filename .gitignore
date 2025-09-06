@@ -1,0 +1,6 @@
+.vscode
+.idea
+.kiro
+
+node_modules
+src/tests

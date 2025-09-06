@@ -1,0 +1,36 @@
+{
+	"name": "image-processing-app",
+	"type": "module",
+	"version": "1.0.0",
+	"description": "An Image processing application resizing images.",
+	"main": "src/server.ts",
+	"scripts": {
+		"jasmine": "jasmine",
+		"test": "npm run build && npm run jasmine",
+		"start": "tsx src/server.ts"
+	},
+	"keywords": [],
+	"author": "Mostafa Ahmed Mostafa",
+	"license": "ISC",
+	"dependencies": {
+		"cors": "^2.8.5",
+		"express": "^5.1.0",
+		"multer": "^1.4.5-lts.2",
+		"sharp": "^0.34.1"
+	},
+	"devDependencies": {
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.1",
+		"@types/jasmine": "^5.1.7",
+		"@types/multer": "^1.4.12",
+		"@types/node": "^22.15.2",
+		"@types/sharp": "^0.31.1",
+		"@types/supertest": "^6.0.3",
+		"jasmine": "^5.6.0",
+		"jasmine-spec-reporter": "^7.0.0",
+		"supertest": "^7.1.0",
+		"ts-node": "^10.9.2",
+		"tsx": "^4.20.5",
+		"typescript": "^5.8.3"
+	}
+}
